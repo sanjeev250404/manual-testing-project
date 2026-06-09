@@ -28,14 +28,14 @@ Includes test plan, test cases, and bug reports covering core functional modules
 
 ## Test Case Sample
 
-| Test Case ID | Test Scenario | Expected Result | Status |
-|---|---|---|---|
-| TC_001 | Login with valid credentials | User redirected to dashboard | Pass |
-| TC_002 | Login with wrong password | Error message displayed | Pass |
-| TC_003 | Login with empty fields | Validation error shown | Pass |
-| TC_004 | Register with duplicate email | Error message displayed | Pass |
-| TC_005 | Register with empty password | Validation error shown | Pass |
-| TC_006 | Form field with special characters | Input rejected or sanitized | Pass |
+| TC ID | Test Scenario | Steps | Expected Output | Actual Output | Status | Result |
+|---|---|---|---|---|---|---|
+| TC001 | Verify homepage loads without error | 1. Open Chrome and go to https://tutorialsninja.com/demo 2. Press Enter and observe | Homepage should load properly without crash | Homepage loaded successfully without any crash | Pass | Working as Expected |
+| TC002 | Verify all navigation menu links are clickable | 1. Open homepage 2. Hover Desktop menu and click Show All Desktops 3. Repeat for other menus | Each menu should open correct category page without errors | All menu links navigated to correct pages without any crash | Pass | Working as Expected |
+| TC003 | Verify website logo redirects to homepage | 1. Open any product page 2. Click website logo at top left | User should be redirected back to homepage | Clicking logo successfully redirected to homepage | Pass | Working as Expected |
+| TC004 | Verify successful user registration with valid credentials | 1. Click My Account and click Register 2. Enter First Name: Sanjeev, Last Name: R, Email: sanjeev@gmail.com, Phone: 9876543210 3. Enter password and confirm password 4. Check Privacy Policy and click Continue | Account should be created successfully and user lands on success page | Account created successfully and success page displayed with welcome message | Pass | Working as Expected |
+| TC005 | Verify registration fails with already registered email | 1. Go to Registration page 2. Enter same email used in TC004 3. Fill other fields correctly 4. Click Continue | Warning message: E-Mail Address is already registered | Warning message displayed as expected | Pass | Working as Expected |
+| TC006 | Verify name fields reject invalid inputs | 1. Go to Registration page 2. Enter First Name: 1234!abc, Last Name: 4321cba 3. Fill valid email, phone and password 4. Click Continue | System should restrict numeric and special character inputs in name fields and show validation error | System accepted numeric and special characters — registration completed without any warning | Fail | Bug Raised |
 
 ---
 
